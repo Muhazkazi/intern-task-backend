@@ -1,0 +1,35 @@
+{
+  "name": "intern-task-backend",
+  "version": "1.0.0",
+  "description": "Backend developer intern selection task using Express, Sequelize, and MySQL.",
+  "main": "src/server.js",
+  "type": "commonjs",
+  "scripts": {
+    "dev": "node --watch src/server.js",
+    "start": "node src/server.js",
+    "test": "cross-env NODE_ENV=test vitest run"
+  },
+  "keywords": [
+    "express",
+    "sequelize",
+    "mysql",
+    "jwt"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "bcryptjs": "^3.0.2",
+    "dotenv": "^16.6.1",
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "mysql2": "^3.15.1",
+    "sequelize": "^6.37.7",
+    "zod": "^4.1.5"
+  },
+  "devDependencies": {
+    "cross-env": "^10.0.0",
+    "sqlite3": "^5.0.2",
+    "supertest": "^7.1.4",
+    "vitest": "^3.2.4"
+  }
+}
