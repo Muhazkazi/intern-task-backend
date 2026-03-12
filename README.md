@@ -84,6 +84,12 @@ mysql -u root -p intern_task < sql/schema.sql
 npm run dev
 ```
 
+## API Base URL
+
+All endpoints run on:
+
+http://localhost:3000
+
 The server will run on `http://localhost:3000`.
 
 ## Environment Variables
@@ -160,3 +166,4 @@ The tests cover:
 - role restrictions
 - project details with tasks and DPRs
 - DPR creation and filtering
+
